@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Implementasi Figma — Perbaikan</title>
+
+  <!-- Fonts (opsional) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;800&family=Poppins:wght@400;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <div class="container" role="banner">
+      <div class="logo">Diks</div>
+      <nav aria-label="Main navigation">
+        <ul>
+          <li><a href="#">About</a></li>
+          <li><a href="#">Contact</a></li>
+          <li><a href="#">Project</a></li>
+          <li><button class="btn" type="button">Get Started</button></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main role="main">
+    <section id="hero">
+      <div class="hero__desc">
+        <h1 class="hero__title">Landing page title</h1>
+        <p class="desc">Subheading that sets up context, shares more info about the website, or generally gets people psyched to keep scrolling.</p>
+        <div class="hero__actions">
+          <button class="btn" type="button">Primary Action</button>
+          <a href="#" class="btn" style="background:transparent;color:var(--text);border:1px solid rgba(0,0,0,0.08);">Secondary</a>
+        </div>
+      </div>
+
+      <div class="hero__media" aria-hidden="false">
+        <!-- ganti path ke nama file tanpa spasi -->
+        <img src="img/hero-1.png" alt="Preview tampilan produk pada layar besar">
+      </div>
+    </section>
+
+    <section id="hero__heading" aria-labelledby="section-heading">
+      <h2 id="section-heading">Section Heading</h2>
+      <div class="card">
+        <article class="img__desc" aria-labelledby="c1-title">
+          <img src="img/image-1.png" alt="Ilustrasi fitur pertama">
+          <div class="desc">
+            <h3 id="c1-title">Subheading</h3>
+            <p>Body text for whatever you’d like to add more to the subheading.</p>
+          </div>
+        </article>
+
+        <article class="img__desc" aria-labelledby="c2-title">
+          <img src="img/image-2.png" alt="Ilustrasi fitur kedua">
+          <div class="desc">
+            <h3 id="c2-title">Subheading</h3>
+            <p>Body text for whatever you’d like to add more to the subheading.</p>
+          </div>
+        </article>
+
+        <article class="img__desc" aria-labelledby="c3-title">
+          <img src="img/image-3.png" alt="Ilustrasi fitur ketiga">
+          <div class="desc">
+            <h3 id="c3-title">Subheading</h3>
+            <p>Body text for whatever you’d like to add more to the subheading.</p>
+          </div>
+        </article>
+
+        <article class="img__desc" aria-labelledby="c4-title">
+          <img src="img/image-3.png" alt="Ilustrasi fitur keempat">
+          <div class="desc">
+            <h3 id="c4-title">Subheading</h3>
+            <p>Body text for whatever you’dlike to add more to the subheading.</p>
+          </div>
+        </article>
+      </div>
+    </section>
+  </main>
+</body>
+</html>
